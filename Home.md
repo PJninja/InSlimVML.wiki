@@ -1,1 +1,3 @@
-Welcome to the InSlimVML wiki!
+## InSlimVML Wiki Currently Under Development...
+Here you will find support on developing mods for InSlimVML or if your mod doesn't work for BepInEx when both are installed.
+This will be beginner to advanced support.
